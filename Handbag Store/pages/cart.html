@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handbag Store - Cart</title>
+    <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+<body>
+
+    <nav>
+        <a href="../index.html">Aura Bags</a>
+        <button class="menu-toggle">☰</button>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="page">
+        <h1>Your Shopping Cart</h1>
+        
+        <div class="table-container">
+            <!-- Inline CSS for min-width according to assignment rules -->
+            <table style="min-width: 600px; max-width: 100%;">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="../sources/product1.png" alt="Black Handbag" class="table-image"></td>
+                        <td>Midnight Noir</td>
+                        <td>$250</td>
+                        <td>1</td>
+                        <td>$250</td>
+                    </tr>
+                    <tr>
+                        <td><img src="../sources/product2.png" alt="Beige Tote" class="table-image"></td>
+                        <td>Desert Sand Tote</td>
+                        <td>$180</td>
+                        <td>2</td>
+                        <td>$360</td>
+                    </tr>
+                    <tr>
+                        <td><img src="../sources/product3.png" alt="Red Crossbody" class="table-image"></td>
+                        <td>Crimson Crossbody</td>
+                        <td>$140</td>
+                        <td>1</td>
+                        <td>$140</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; margin-top: 20px;">
+            <div style="text-align: right;">
+                <h3>Subtotal: $750</h3>
+                <button class="lg-button">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h2>Aura Bags</h2>
+                <p>Your destination for luxury handbags and accessories.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <a href="../index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div>
+                <h2>Support</h2>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Returns</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Bags. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>
